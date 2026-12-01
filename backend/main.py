@@ -44,4 +44,3 @@ def health():
 @app.get("/me")
 def me(user: dict = Depends(current_user)):
     return {"id": user["sub"], "name": user.get("name"), "email": user.get("email"), "role": user.get("role")}
-
