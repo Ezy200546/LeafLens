@@ -1,2 +1,13 @@
 fastapi[standard]
-pyjwt[crypto]
+psycopg[binary]>=3.1
+python-multipart
+PyJWT
+opencv-python-headless
+numpy
+# --- tests ---
+pytest
+httpx
+# --- real disease detection (needed to run / train the MobileNetV2 model; see docs/MODEL.md) ---
+# torch
+# torchvision
+# scikit-learn

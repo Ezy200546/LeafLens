@@ -1,0 +1,33 @@
+{
+  "name": "leaflens-mobile",
+  "version": "2.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "*",
+    "expo": "~58.0.0",
+    "expo-constants": "*",
+    "expo-document-picker": "*",
+    "expo-image-picker": "*",
+    "expo-linking": "*",
+    "expo-router": "*",
+    "expo-secure-store": "*",
+    "expo-status-bar": "*",
+    "react": "*",
+    "react-native": "*",
+    "react-native-safe-area-context": "*",
+    "react-native-screens": "*"
+  },
+  "devDependencies": {
+    "@types/react": "*",
+    "tsx": "*",
+    "typescript": "*"
+  }
+}

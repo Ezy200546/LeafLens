@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "LeafLens",
+    "slug": "leaflens",
+    "version": "2.0.0",
+    "scheme": "leaflens",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "LeafLens uses the camera to photograph rice leaves for disease detection.",
+        "NSPhotoLibraryUsageDescription": "LeafLens lets you choose a rice leaf photo from your gallery."
+      }
+    },
+    "android": {
+      "usesCleartextTraffic": true
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "LeafLens uses the camera to photograph rice leaves for disease detection.",
+          "photosPermission": "LeafLens lets you choose a rice leaf photo from your gallery."
+        }
+      ],
+      "expo-document-picker"
+    ]
+  }
+}

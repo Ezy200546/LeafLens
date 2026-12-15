@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "architecture": "mobilenet_v2",
+  "classes": [
+    "healthy",
+    "blast",
+    "brown_spot",
+    "bacterial_blight"
+  ],
+  "best_val_accuracy": 0.941489,
+  "epoch_in_run": 1,
+  "epoch_total": 2,
+  "saved_utc": "2026-12-15T12:37:43+00:00",
+  "resumed_from": "models\\mobilenetv2_rice.pt",
+  "learning_rate": 0.0001,
+  "epochs_requested": 1,
+  "train_images": 2255,
+  "val_images": 564,
+  "weights_sha256_16": "22bc40665b39a8fb"
+}

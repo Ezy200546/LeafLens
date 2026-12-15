@@ -1,0 +1,11 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+.env
+backend/data/
+backend/models/*.pt
+!backend/models/mobilenetv2_rice.pt
+dataset/
+node_modules/
+.expo/
