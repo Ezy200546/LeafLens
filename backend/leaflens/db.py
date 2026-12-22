@@ -21,9 +21,11 @@ class DuplicateEmail(Exception):
 
 def connect():
     if not config.DATABASE_URL:
-        raise RuntimeError("DATABASE_URL is not set. Copy backend/.env.example to backend/.env and put your "
-                           "PostgreSQL connection string in it (see README).")
-    kwargs = {"row_factory": dict_row}
+        found = "exists but has no usable DATABASE_URL line (save it as UTF-8 and use DATABASE_URL=...)" \
+            if config.ENV_FILE.exists() else "does not exist"
+        raise RuntimeError(f"DATABASE_URL is not set. The settings file {config.ENV_FILE} {found}. "
+                           "Copy backend/.env.example to backend/.env, then start the backend again (see README).")
+    kwargs = {"row_factory": dict_row, "connect_timeout": 10}   # fail fast instead of hanging if PostgreSQL is down
     if config.DB_SEARCH_PATH:
         if not re.fullmatch(r"[a-z0-9_]+", config.DB_SEARCH_PATH):
             raise RuntimeError("Invalid schema name for tests")
